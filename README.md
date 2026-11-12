@@ -4,6 +4,24 @@
 ![Temperature](https://img.shields.io/badge/Temperature-300_K-green)
 ![Cost](https://img.shields.io/badge/Cost-<$50k-brightgreen)
 [![DOI](https://zenodo.org/badge/1112727961.svg)](https://doi.org/10.5281/zenodo.18050752)
+
+## 🔧 Update (November 2026): v2, the Honest Simulation
+
+I haven't forgotten about this one. I went back through every v1 simulation with fresh eyes, and with an AI assistant, and found that **the v1 sims encoded their own results**. Matched receivers shared the sender's variable, and the mismatch suppression was typed in by hand. When run as written, several actually contradicted this README: 67% fidelity instead of >99%, and Earth–Moon runs that printed "No FTL detected."
+
+So I rebuilt it. **[`v2_honest_simulation/`](v2_honest_simulation/)** simulates real 1 mm YIG spheres at 300 K, with thermal noise and every classical leakage path I could think of. The "coherence field" is an optional knob that defaults to **zero**. Nothing is hard-coded to succeed.
+
+What v2 shows:
+- **The old "topology contrast" was confounded.** Retuning the magnet to "switch topology" also detunes the frequency, and ordinary leakage alone then drops about 25 dB, which is the >20 dB signature v1 predicted.
+- **A 2×2 design (frequency × topology) plus a dummy load fixes it.** It separates real topology effects from leakage, and it catches an injected effect.
+- **One hour of a null result would bound any such coupling at about −140 dB.**
+- **A ~1 km test with independent clocks settles "instant vs. light-speed."** The Moon isn't needed.
+
+The full list of v1 problems is in [`ERRATA_v1.md`](v2_honest_simulation/ERRATA_v1.md). The plan is preregistered in [`PREREGISTRATION.md`](v2_honest_simulation/PREREGISTRATION.md). The v1 files stay as they were, for history.
+
+**Status: no experimental evidence yet, for or against.** It's still a great experiment even if it fails, and now it actually *can* fail.
+
+---
 > "What if quantum 'spookiness' isn’t a bug — it’s the signature of a deeper substrate?"
 ****"100 years ago this month, Heisenberg revealed the quantum veil. This experiment asks: what's behind it?"****
 

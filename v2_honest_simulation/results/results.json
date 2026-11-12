@@ -1,0 +1,396 @@
+{
+  "setup": {
+    "f0_GHz": 5.0,
+    "alpha": 0.0001,
+    "T_K": 300.0,
+    "kappa_per_s": 6283185.307179586,
+    "linewidth_FWHM_MHz": 1.0,
+    "n_thermal": 1249.6972140558075,
+    "sender_amplitude_a": 10000.0,
+    "numpy": "2.5.4"
+  },
+  "chern": {
+    "qwz_check": {
+      "-3.0": 0.0,
+      "-1.0": -1.0,
+      "1.0": 1.0,
+      "3.0": 0.0
+    },
+    "magnon_C_values_found": [
+      -1,
+      1
+    ],
+    "max_abs_noninteger_residual": 1.7763568394002505e-15,
+    "gap_closed_points": [
+      0.0
+    ],
+    "C_independent_of_Bz": true,
+    "C_at_v1_claimed_point_D0.9_Bz0.25": {
+      "24": -1.0,
+      "48": -1.0,
+      "96": -1.0
+    },
+    "C_for_samples_used_in_2x2": {
+      "D=+0.2": -1,
+      "D=-0.2": 1
+    }
+  },
+  "v1_protocol_confound": {
+    "g_cf": 0.0,
+    "leak_dB": -60,
+    "matched_amp": 10.07707487260605,
+    "matched_sigma": 30.63897967231771,
+    "detuned10MHz_amp": 0.5403873198200331,
+    "detuned10MHz_sigma": 11.687996227858866,
+    "apparent_topology_contrast_dB": -25.41258671244714,
+    "lorentzian_prediction_dB": -26.03144372620182
+  },
+  "factorial_2x2": {
+    "injected_2g_over_kappa": 0.001,
+    "g_injected_per_s": 3141.592653589793,
+    "nbits_per_cell": 4000,
+    "tabletop_classical_world": {
+      "F-match / T-match": {
+        "N": 4000,
+        "amp": 9.86631611445711,
+        "v": 0.11145828348714672,
+        "R": 873.3688571618968,
+        "p": 0.0,
+        "sigma": 41.68259253688757,
+        "P_excess": 97.23273538690889,
+        "P_se": 4.656952922129182
+      },
+      "F-match / T-mismatch": {
+        "N": 4000,
+        "amp": 10.00920658745445,
+        "v": 0.10171807551178162,
+        "R": 984.9204873988949,
+        "p": 0.0,
+        "sigma": 44.27664355200498,
+        "P_excess": 100.08249843482977,
+        "P_se": 4.513396152930671
+      },
+      "F-detuned / T-match": {
+        "N": 4000,
+        "amp": 0.1955208104446449,
+        "v": 0.0020864633251228546,
+        "R": 18.32209886300293,
+        "p": 1.1036047649008925e-08,
+        "sigma": 5.594922019362504,
+        "P_excess": 0.036141923991807906,
+        "P_se": 0.012456762301001522
+      },
+      "F-detuned / T-mismatch": {
+        "N": 4000,
+        "amp": 0.1655666807771751,
+        "v": 0.002061119054184932,
+        "R": 13.299729449355455,
+        "p": 1.6749463059413778e-06,
+        "sigma": 4.6481106200017885,
+        "P_excess": 0.02535120672938607,
+        "P_se": 0.010428418970705098
+      },
+      "Dummy load": {
+        "N": 4000,
+        "amp": 9.798761192630664,
+        "v": 0.10855920330251889,
+        "R": 884.4549148232085,
+        "p": 0.0,
+        "sigma": 41.947562228660956,
+        "P_excess": 95.9071617069022,
+        "P_se": 4.564536694171269
+      },
+      "topology_effect_in_F-matched": {
+        "diff": -2.849763047920888,
+        "se": 6.48521050947592,
+        "z": -0.4394249105340425
+      },
+      "frequency_effect_in_T-matched": {
+        "diff": 97.19659346291708,
+        "se": 4.656969582234197,
+        "z": 20.87121071902872
+      }
+    },
+    "tabletop_with_hypothetical_CF": {
+      "F-match / T-match": {
+        "N": 4000,
+        "amp": 12.82377076734548,
+        "v": 0.10601805089335024,
+        "R": 1551.1424262916644,
+        "p": 0.0,
+        "sigma": 55.609438258398974,
+        "P_excess": 164.3430786425311,
+        "P_se": 5.904058398940738
+      },
+      "F-match / T-mismatch": {
+        "N": 4000,
+        "amp": 9.677565946522824,
+        "v": 0.10632961793996605,
+        "R": 880.8014593090722,
+        "p": 0.0,
+        "sigma": 41.86042546431489,
+        "P_excess": 93.54895303135824,
+        "P_se": 4.461541757808344
+      },
+      "F-detuned / T-match": {
+        "N": 4000,
+        "amp": 0.521394233819119,
+        "v": 0.002061583677503845,
+        "R": 131.8655895592766,
+        "p": 5.388924529882897e-58,
+        "sigma": 16.01059253992707,
+        "P_excess": 0.26979036338232226,
+        "P_se": 0.033416177912098256
+      },
+      "F-detuned / T-mismatch": {
+        "N": 4000,
+        "amp": 0.20091915638919242,
+        "v": 0.0020212352917482784,
+        "R": 19.97219599764053,
+        "p": 2.1192660783858403e-09,
+        "sigma": 5.874604822045941,
+        "P_excess": 0.038347272112396476,
+        "P_se": 0.012613608190217
+      },
+      "Dummy load": {
+        "N": 4000,
+        "amp": 10.136028392119329,
+        "v": 0.10666148430537364,
+        "R": 963.2255938957819,
+        "p": 0.0,
+        "sigma": 43.78417207218698,
+        "P_excess": 102.63241008154377,
+        "P_se": 4.680302027273958
+      },
+      "topology_effect_in_F-matched": {
+        "diff": 70.79412561117287,
+        "se": 7.400220296367551,
+        "z": 9.566488938974244
+      },
+      "frequency_effect_in_T-matched": {
+        "diff": 164.07328827914878,
+        "se": 5.904152963723834,
+        "z": 27.789471120962524
+      }
+    },
+    "v2_isolated_classical_world": {
+      "F-match / T-match": {
+        "N": 4000,
+        "amp": 0.5908637912555833,
+        "v": 0.10625621616457863,
+        "R": 3.2856432538137335,
+        "p": 0.037416509038594795,
+        "sigma": 1.7814864405437671,
+        "P_excess": 0.2428638036523429,
+        "P_se": 0.25080263378298867
+      },
+      "F-match / T-mismatch": {
+        "N": 4000,
+        "amp": 0.3939792596494152,
+        "v": 0.10905636568507651,
+        "R": 1.423297540302518,
+        "p": 0.24091826791287388,
+        "sigma": 0.703351801238126,
+        "P_excess": 0.046163291348824825,
+        "P_se": 0.14819612836226684
+      },
+      "F-detuned / T-match": {
+        "N": 4000,
+        "amp": 0.05920081689831966,
+        "v": 0.002103457578107141,
+        "R": 1.6661789417128212,
+        "p": 0.1889677446503425,
+        "sigma": 0.8817066030790581,
+        "P_excess": 0.001401279143321229,
+        "P_se": 0.0032124128391322
+      },
+      "F-detuned / T-mismatch": {
+        "N": 4000,
+        "amp": 0.056058362995948914,
+        "v": 0.0020997328675161748,
+        "R": 1.4966380297237343,
+        "p": 0.2238815795316384,
+        "sigma": 0.7591494532747932,
+        "P_excess": 0.0010428071942693998,
+        "P_se": 0.002964474859989078
+      },
+      "Dummy load": {
+        "N": 4000,
+        "amp": 0.1347885280962275,
+        "v": 0.10564952533937585,
+        "R": 0.17196430602018298,
+        "p": 0.8420092272924857,
+        "sigma": -1.0027499033679181,
+        "P_excess": -0.08748157803302835,
+        "P_se": 0.10564952533937585
+      },
+      "topology_effect_in_F-matched": {
+        "diff": 0.19670051230351807,
+        "se": 0.2913143552488435,
+        "z": 0.6752173683150444
+      },
+      "frequency_effect_in_T-matched": {
+        "diff": 0.24146252450902167,
+        "se": 0.2508232060809624,
+        "z": 0.9626801613845919
+      }
+    },
+    "v2_isolated_with_hypothetical_CF": {
+      "F-match / T-match": {
+        "N": 4000,
+        "amp": 8.456138134116186,
+        "v": 0.10715336689660554,
+        "R": 667.3264145983562,
+        "p": 1.5269348651893847e-290,
+        "sigma": 36.40911709744472,
+        "P_excess": 71.39911877635735,
+        "P_se": 3.913156498878106
+      },
+      "F-match / T-mismatch": {
+        "N": 4000,
+        "amp": 0.12853738937204318,
+        "v": 0.10586225393068603,
+        "R": 0.15606941901499688,
+        "p": 0.8554998003561733,
+        "sigma": -1.0603170187397355,
+        "P_excess": -0.0893403934641058,
+        "P_se": 0.10586225393068603
+      },
+      "F-detuned / T-match": {
+        "N": 4000,
+        "amp": 0.45510760942030654,
+        "v": 0.0020558873826221962,
+        "R": 100.74624607505974,
+        "p": 1.7638484067553507e-44,
+        "sigma": 13.9418315584901,
+        "P_excess": 0.2050670487696441,
+        "P_se": 0.029110413759412437
+      },
+      "F-detuned / T-mismatch": {
+        "N": 4000,
+        "amp": 0.02172750758838816,
+        "v": 0.0021097984152911855,
+        "R": 0.2237581479737295,
+        "p": 0.799508473733057,
+        "sigma": -0.8398668387984689,
+        "P_excess": -0.0016377138292877204,
+        "P_se": 0.0021097984152911855
+      },
+      "Dummy load": {
+        "N": 4000,
+        "amp": 0.27331468383018315,
+        "v": 0.1047464299323543,
+        "R": 0.7131595458235201,
+        "p": 0.49009327648337,
+        "sigma": 0.024835025991309056,
+        "P_excess": -0.030045513535161328,
+        "P_se": 0.1047464299323543
+      },
+      "topology_effect_in_F-matched": {
+        "diff": 71.48845916982147,
+        "se": 3.9145881777677762,
+        "z": 18.262063829811716
+      },
+      "frequency_effect_in_T-matched": {
+        "diff": 71.1940517275877,
+        "se": 3.9132647752102336,
+        "z": 18.19300656029924
+      }
+    }
+  },
+  "sensitivity": {
+    "assumption": "white noise: real hardware has 1/f drift, so measure the Allan deviation and stop trusting 1/sqrt(T) scaling past its minimum",
+    "alpha=0.0001": {
+      "bit_time_s": 2e-06,
+      "var_per_bit": 425.82779657220516,
+      "response_eta": 0.826018284315899,
+      "kappa_per_s": 6283185.307179586,
+      "discovery_5sigma_90pc_2g_over_kappa": {
+        "0.01s": 0.0001670805841734786,
+        "1s": 1.6708970482985237e-05,
+        "60s": 2.157030556734265e-06,
+        "3600s": 2.78460012186723e-07
+      },
+      "null_95CL_upper_limit_2g_over_kappa": {
+        "0.01s": 6.286382206489414e-05,
+        "1s": 6.286725369833157e-06,
+        "60s": 8.115795487421248e-07,
+        "3600s": 1.0477016671260274e-07
+      },
+      "null_95CL_upper_limit_g_per_s_1h": 0.3291451860596907,
+      "equivalent_leak_dB_1h": -139.59524730059346
+    },
+    "monte_carlo_check_target_0.9": {
+      "1000": {
+        "injected_2g_over_kappa": 0.0003735933097589595,
+        "detected_fraction": 0.8666666666666667,
+        "reps": 150
+      },
+      "4000": {
+        "injected_2g_over_kappa": 0.00018679665487947975,
+        "detected_fraction": 0.9166666666666666,
+        "reps": 60
+      }
+    },
+    "null_false_positive_rate_p<0.05": 0.05,
+    "alpha=3e-05": {
+      "bit_time_s": 6e-06,
+      "var_per_bit": 457.70238712069556,
+      "response_eta": 0.8054169637154673,
+      "kappa_per_s": 1884955.5921538759,
+      "discovery_5sigma_90pc_2g_over_kappa": {
+        "0.01s": 0.0003077018346873703,
+        "1s": 3.077186316282814e-05,
+        "60s": 3.972467914612476e-06,
+        "3600s": 5.128223429477506e-07
+      },
+      "null_95CL_upper_limit_2g_over_kappa": {
+        "0.01s": 0.00011577235907162194,
+        "1s": 1.1577867889573491e-05,
+        "60s": 1.4946351628948854e-06,
+        "3600s": 1.929486461724185e-07
+      },
+      "null_95CL_upper_limit_g_per_s_1h": 0.1818498148006099,
+      "equivalent_leak_dB_1h": -134.29116528633583
+    }
+  },
+  "timing_1km": {
+    "distance_m": 1000.0,
+    "light_time_us": 3.3356409519815204,
+    "sync_sigma_ns": 29.999999999999996,
+    "spacelike_decision_deadline_us": 3.0735089176255563,
+    "illustrative_strength": 0.01,
+    "note": "1 km gives 3.34 us; a 100 ms lock-in time constant corresponds to 30,000 km",
+    "no coupling": {
+      "accuracy_at_spacelike_deadline": 0.5095,
+      "tau_used_us": 2.9999999999999996,
+      "p_value_vs_chance": 0.2040238177399436,
+      "accuracy_at_6us": 0.4855
+    },
+    "classical, light-speed": {
+      "accuracy_at_spacelike_deadline": 0.4815,
+      "tau_used_us": 2.9999999999999996,
+      "p_value_vs_chance": 0.9532461270739903,
+      "accuracy_at_6us": 0.985
+    },
+    "hypothetical instantaneous CF": {
+      "accuracy_at_spacelike_deadline": 0.999,
+      "tau_used_us": 2.9999999999999996,
+      "p_value_vs_chance": 0.0,
+      "accuracy_at_6us": 0.9985
+    }
+  },
+  "self_checks": {
+    "QWZ textbook Chern numbers (0,-1,+1,0 pattern)": true,
+    "magnon model gives only |C|<=1": true,
+    "FHS results are integers": true,
+    "classical world: no topology effect (|z|<3) in either setup": true,
+    "injected CF is recovered as a topology effect (z>5) in isolated setup": true,
+    "isolated classical world: every cell below 5 sigma": true,
+    "null false-positive rate at p<0.05 within 0.01..0.10": true,
+    "MC detection at threshold ~90% (0.75..1.0)": true,
+    "light-speed world is at chance inside spacelike window (p>0.01)": true,
+    "instantaneous world beats chance inside spacelike window (p<1e-6)": true
+  },
+  "runtime_s": 29.4
+}
