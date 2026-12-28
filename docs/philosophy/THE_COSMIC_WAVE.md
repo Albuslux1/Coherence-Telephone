@@ -1,3 +1,7 @@
+> **Philosophy, not a measurement.** This page keeps John Bollinger's original speculative essay. It is not evidence for a coherence field. Current physics corrections live in `docs/theory/` and `simulation/`.
+
+> **Retired claims still appear below in December 2025 wording.** This essay is kept as philosophy. Do not treat the following as current project physics: θ = 2πC as an address; C ≥ 3 as a threshold; YIG as a topological telephone; “simulation validation complete”; Earth–Moon as the first decisive test. Current corrections: [`../theory/OVERVIEW.md`](../theory/OVERVIEW.md) and [`../../simulation/ERRATA_v1.md`](../../simulation/ERRATA_v1.md).
+
 # THE COSMIC WAVE
 
 ## The Universe as an Eternal Oscillation Between Coherence and Entropy

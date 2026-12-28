@@ -1,3 +1,7 @@
+> **Philosophy, not a measurement.** This page keeps John Bollinger's original speculative essay. It is not evidence for a coherence field. Current physics corrections live in `docs/theory/` and `simulation/`.
+
+> **Retired claims still appear below in December 2025 wording.** This essay is kept as philosophy. Do not treat the following as current project physics: θ = 2πC as an address; C ≥ 3 as a threshold; YIG as a topological telephone; “simulation validation complete”; Earth–Moon as the first decisive test. Current corrections: [`../theory/OVERVIEW.md`](../theory/OVERVIEW.md) and [`../../simulation/ERRATA_v1.md`](../../simulation/ERRATA_v1.md).
+
 # The Entropy-Coherence Dynamic
 
 ### How Thermodynamics Shapes the Coherence Field
@@ -18,7 +22,7 @@ The relationship between entropy and coherence isn't opposition. It's a **dance*
 
 ## Part I: The Cosmic Dance
 
-![The Cosmic Dance](../../assets/cosmic_dance_entropy_coherence.png)
+![The Cosmic Dance](../../archive/v1/assets/cosmic_dance_entropy_coherence.png)
 *Entropy and coherence evolve together through cosmic time. Spacetime stability emerges from their interaction.*
 
 ### The Core Relationship
@@ -45,7 +49,7 @@ This is why the universe looks the way it does. The specific entropy conditions 
 
 ## Part II: Entropy Sets the Context
 
-![Entropy Levels and Emergence](../../assets/entropy_levels_emergence.png)
+![Entropy Levels and Emergence](../../archive/v1/assets/entropy_levels_emergence.png)
 *Different entropy levels produce fundamentally different coherence patterns and realities.*
 
 ### Zero Entropy: Pure Coherence
@@ -86,7 +90,7 @@ At S → 1 (far future):
 
 ## Part III: The Emergence Cascade
 
-![The Emergence Cascade](../../assets/emergence_cascade.png)
+![The Emergence Cascade](../../archive/v1/assets/emergence_cascade.png)
 *Reality emerges through a chain: Entropy → Coherence Pattern → Spacetime → Matter → Experience*
 
 ### The Mathematical Relationship
@@ -118,7 +122,7 @@ The Second Law ensures this cascade continues: entropy increases → coherence d
 
 ## Part IV: Topological Protection Against Entropy
 
-![Topological Entropy Protection](../../assets/topological_entropy_protection.png)
+![Topological Entropy Protection](../../archive/v1/assets/topological_entropy_protection.png)
 *Chern numbers create local low-entropy bubbles, enabling coherence field access even in high-entropy environments.*
 
 ### The Experimental Challenge
@@ -153,14 +157,14 @@ Where:
 
 **This is why C ≥ 3 is the threshold.** Below that, environmental entropy overwhelms the topological protection. At C = 3 and above, the device maintains sufficient coherence for substrate access.
 
-![Protection Factor Chart](../../assets/protection_factor_chart.png)
+![Protection Factor Chart](../../archive/v1/assets/protection_factor_chart.png)
 *Quantitative relationship between Chern number, effective entropy, and recoverable coherence.*
 
 ---
 
 ## Part V: Cosmic Evolution Through the Entropy Lens
 
-![Cosmic Entropy Timeline](../../assets/cosmic_entropy_timeline.png)
+![Cosmic Entropy Timeline](../../archive/v1/assets/cosmic_entropy_timeline.png)
 *The entire history of the universe is the story of entropy increasing and coherence decreasing.*
 
 ### Reading the Timeline
@@ -313,4 +317,4 @@ And that changes everything.
 
 ---
 
-*[Return to Main Repository](../../README.md) | [Cosmic Coherence Field](./THE_COSMIC_COHERENCE_FIELD.md) | [Experimental Protocol](../../Magnon-Implementation/EXPERIMENTAL_PROTOCOL.md)*
+*[Return to Main Repository](../../README.md) | [Cosmic Coherence Field](./THE_COSMIC_COHERENCE_FIELD.md) | [Experimental Protocol](../protocol/EXPERIMENTAL_PROTOCOL.md)*
