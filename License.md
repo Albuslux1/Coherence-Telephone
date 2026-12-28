@@ -1,3 +1,12 @@
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="assets/brand/doc-strip-mobile-light.jpg">
+    <source media="(max-width: 640px)" srcset="assets/brand/doc-strip-mobile-dark.jpg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/brand/doc-strip-light.jpg">
+    <img src="assets/brand/doc-strip-dark.jpg" alt="Coherence-Telephone documentation" width="100%">
+  </picture>
+</p>
+
 Coherence Telephone License (v1.0 – December 2025)
 Preamble and Acknowledgments
 This project builds on foundational work in topological quantum protection, particularly the experimental realizations of higher-order topological phases by Pan Jianwei and the USTC team (e.g., Zuchongzhi processor demonstrations, Science, November 28, 2025). Their innovations in error-corrected qubits and non-equilibrium phases are critical to the hypotheses here. Credit and thanks to Professor Pan Jianwei for advancing the field—without this, Coherence Telephone wouldn't exist.

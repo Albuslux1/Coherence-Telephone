@@ -1,5 +1,10 @@
 <p align="center">
-  <img src="assets/brand/hero.svg" alt="Coherence Telephone — speculative thought experiment, honest simulation, can fail" width="100%">
+  <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="assets/brand/banner-mobile-light.jpg">
+    <source media="(max-width: 640px)" srcset="assets/brand/banner-mobile-dark.jpg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/brand/banner-light.jpg">
+    <img src="assets/brand/banner-dark.jpg" alt="Artistic illustration for Coherence-Telephone. How E.T. Learned to phone home. Speculative thought experiment, honest simulation, can fail. Not a real device or laboratory result." width="100%">
+  </picture>
 </p>
 
 # Coherence Telephone
@@ -69,8 +74,10 @@ What the current simulation actually shows (fixed seeds; numbers from [`simulati
 - A **~1 km** test with independent clocks settles instant versus light-speed. Light-speed coupling stays at chance inside the spacelike window (**48%**). A hypothetical instantaneous coupling reaches **99.9%**.
 
 <p align="center">
-  <img src="simulation/figures/fig2_v1_protocol_confound.png" alt="Classical leakage alone reproduces the v1 topology contrast" width="48%">
-  <img src="simulation/figures/fig5_timing_1km.png" alt="1 km timing test with independent clocks" width="48%">
+  <img src="simulation/figures/fig2_v1_protocol_confound.png" alt="Classical leakage alone reproduces the v1 topology contrast" width="100%">
+</p>
+<p align="center">
+  <img src="simulation/figures/fig5_timing_1km.png" alt="1 km timing test with independent clocks" width="100%">
 </p>
 
 ---

@@ -4,6 +4,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.colors import LinearSegmentedColormap
 from scipy import stats
 from scipy.optimize import brentq
 
@@ -54,7 +55,9 @@ def chern_study(figdir, N=24):
                                          "D=-0.2": int(round(magnon_chern(-0.2, 0.25, N=N)[0]))}
 
     fig, ax = plt.subplots(1, 2, figsize=(11, 4.2))
-    im = ax[0].imshow(grid.T, origin="lower", aspect="auto", cmap="coolwarm", vmin=-1.5, vmax=1.5,
+    chern_cmap = LinearSegmentedColormap.from_list(
+        "chern", [PALETTE["violet"], "#12182a", PALETTE["cyan"]])
+    im = ax[0].imshow(grid.T, origin="lower", aspect="auto", cmap=chern_cmap, vmin=-1.5, vmax=1.5,
                       extent=[D_vals[0] - 0.05, D_vals[-1] + 0.05, B_vals[0] - 0.1, B_vals[-1] + 0.1])
     cb = plt.colorbar(im, ax=ax[0], label="Chern number of lower magnon band")
     cb.ax.yaxis.label.set_color(PALETTE["text"]); cb.ax.tick_params(colors=PALETTE["muted"])
@@ -151,19 +154,24 @@ def factorial(figdir, seed=3, nbits=4000):
     for name, base in setups.items():
         out[name] = _run_cells(base, rng, nbits)
 
-    fig, axs = plt.subplots(2, 2, figsize=(11.2, 8.2), sharey=True)
+    fig, axs = plt.subplots(2, 2, figsize=(11.2, 8.2), sharey=False)
     labels = ["F match\nT match", "F match\nT mismatch", "F detuned\nT match", "F detuned\nT mismatch", "dummy"]
     colors = [PALETTE["cyan"], PALETTE["amber"], PALETTE["lime"], PALETTE["violet"], PALETTE["muted"]]
     for ax, (name, res) in zip(axs.ravel(), [(n, out[n]) for n in setups]):
         vals_ = [res[c[0]]["sigma"] for c in CELLS]
-        ax.bar(range(5), [max(v, 0.1) for v in vals_], color=colors)
+        ax.bar(range(5), vals_, color=colors)
+        span = max(vals_) - min(min(vals_), 0.0)
+        pad = max(1.6, 0.16 * max(span, 1.0))
         for x_, v_ in enumerate(vals_):
-            ax.text(x_, max(v_, 0.1) * 1.18, f"{v_:.1f}", ha="center", fontsize=8, color=PALETTE["text"])
+            va = "bottom" if v_ >= 0 else "top"
+            y_ = v_ + (0.35 if v_ >= 0 else -0.35)
+            ax.text(x_, y_, f"{v_:.1f}", ha="center", va=va, fontsize=10, color=PALETTE["text"])
+        ax.axhline(0, color=PALETTE["muted"], lw=0.8)
         ax.axhline(5, color=PALETTE["red"], ls="--", lw=1)
-        ax.set_xticks(range(5)); ax.set_xticklabels(labels, fontsize=8)
+        ax.set_xticks(range(5)); ax.set_xticklabels(labels, fontsize=9)
         te = res["topology_effect_in_F-matched"]["z"]
-        ax.set_title(f"{name.replace('_', ' ')}\ncontrast z = {te:+.1f}", fontsize=9)
-        ax.set_yscale("log"); ax.set_ylim(0.1, 200)
+        ax.set_title(f"{name.replace('_', ' ')}\ncontrast z = {te:+.1f}", fontsize=10)
+        ax.set_ylim(min(min(vals_), 0.0) - pad, max(max(vals_), 5.0) + pad)
     axs[0, 0].set_ylabel("significance [sigma]")
     axs[1, 0].set_ylabel("significance [sigma]")
     fig.suptitle("2x2 template + dummy load. On YIG this is a leakage-bound design;\n"
@@ -248,7 +256,7 @@ def sensitivity(figdir, seed=4, ncal=20000, mc=(1000, 150, 4000, 60)):
     for lvl in (1e-3, 1e-4, 1e-5, 1e-6, 1e-7):
         ax.text(5e3, lvl, f" = {20*np.log10(lvl):.0f} dB leak", va="center", fontsize=7, color=PALETTE["muted"])
     ax.set_xlim(1e-3, 6e4)
-    ax.set_title("How small a coupling the YIG link can see (dotted: leak-subtracted, x sqrt 2)", fontsize=10)
+    ax.set_title("Simulated null bound on a hypothetical coupling (dotted: leak-subtracted, x sqrt 2)", fontsize=10)
     ax.legend(fontsize=7); ax.grid(True, which="both", alpha=0.2)
     fig.tight_layout(); fig.savefig(f"{figdir}/fig4_sensitivity_bound.png"); plt.close(fig)
     return out
@@ -466,7 +474,16 @@ def phonon_leakage_check(figdir, seed=9, nbits=1500):
     vals = [matched["sigma"], detuned["sigma"], dummy["sigma"]]
     ax.bar(["matched\nfrequency", "detuned\n10 MHz", "dummy load"], vals,
            color=[PALETTE["cyan"], PALETTE["amber"], PALETTE["muted"]])
+    ax.axhline(0, color=PALETTE["muted"], lw=0.8)
     ax.axhline(5, color=PALETTE["red"], ls="--", label="5 sigma")
+    ymin = min(min(vals), 0.0)
+    ymax = max(max(vals), 5.0)
+    pad = max(1.8, 0.14 * (ymax - ymin))
+    for x_, v_ in enumerate(vals):
+        va = "bottom" if v_ >= 0 else "top"
+        y_ = v_ + (0.35 if v_ >= 0 else -0.35)
+        ax.text(x_, y_, f"{v_:.1f}", ha="center", va=va, fontsize=9, color=PALETTE["text"])
+    ax.set_ylim(ymin - pad, ymax + pad)
     ax.set_ylabel("significance [sigma]")
     ax.set_title("Injected phonon crosstalk (g_cf = 0)\nfrequency detuning suppresses a classical mechanical path")
     ax.legend(fontsize=8)

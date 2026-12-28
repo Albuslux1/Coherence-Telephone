@@ -1,3 +1,12 @@
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="../assets/brand/doc-strip-mobile-light.jpg">
+    <source media="(max-width: 640px)" srcset="../assets/brand/doc-strip-mobile-dark.jpg">
+    <source media="(prefers-color-scheme: light)" srcset="../assets/brand/doc-strip-light.jpg">
+    <img src="../assets/brand/doc-strip-dark.jpg" alt="Coherence-Telephone documentation" width="100%">
+  </picture>
+</p>
+
 # Preregistration: Coherence Telephone, Phase 1 (YIG two-node test)
 
 *Template prepared with the v2 simulation. Fill in every `[TBD]`, then freeze it (date + git commit hash, and ideally a copy on OSF: https://osf.io/prereg) **before collecting any data**. Nothing below may change after the freeze. Any deviation is reported as a deviation.*

@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SKIP_DIRS = {".git", "archive", "__pycache__", ".pytest_cache"}
 MD_LINK = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 HTML_LINK = re.compile(r"""(?:href|src)=["']([^"']+)["']""", re.I)
+SRCSET = re.compile(r"""srcset=["']([^"']+)["']""", re.I)
 
 
 def active_files():
@@ -22,6 +23,11 @@ def active_files():
 def targets(path: Path):
     text = path.read_text(encoding="utf-8", errors="replace")
     found = MD_LINK.findall(text) + HTML_LINK.findall(text)
+    for srcset in SRCSET.findall(text):
+        for candidate in srcset.split(","):
+            url = candidate.strip().split()[0]
+            if url:
+                found.append(url)
     for raw in found:
         link = raw.strip().split()[0].strip("<>")
         if not link or link.startswith(("http://", "https://", "mailto:", "#")):

@@ -1,3 +1,12 @@
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="../assets/brand/doc-strip-mobile-light.jpg">
+    <source media="(max-width: 640px)" srcset="../assets/brand/doc-strip-mobile-dark.jpg">
+    <source media="(prefers-color-scheme: light)" srcset="../assets/brand/doc-strip-light.jpg">
+    <img src="../assets/brand/doc-strip-dark.jpg" alt="Coherence-Telephone documentation" width="100%">
+  </picture>
+</p>
+
 # Errata for Coherence Telephone v1 (found Nov 2026)
 
 v1 files are archived under `archive/v1/` and left unchanged for the record. This page lists what was wrong and what v2 does instead. These were found by running every v1 script (26 files) on Python 3.13 / NumPy 2.

@@ -15,7 +15,10 @@ DST_FIG.mkdir(parents=True, exist_ok=True)
 DST_DATA.mkdir(parents=True, exist_ok=True)
 ASSET_FIG.mkdir(parents=True, exist_ok=True)
 (ROOT / "showcase" / "brand").mkdir(parents=True, exist_ok=True)
-shutil.copy2(ROOT / "assets" / "brand" / "hero.svg", ROOT / "showcase" / "brand" / "hero.svg")
+for name in ("hero-art-web.jpg", "hero-art.webp", "banner-dark.jpg"):
+    src = ROOT / "assets" / "brand" / name
+    if src.exists():
+        shutil.copy2(src, ROOT / "showcase" / "brand" / name)
 
 if not SRC_JSON.exists():
     raise SystemExit("Run simulation/run_all.py first")

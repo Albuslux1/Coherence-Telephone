@@ -1,3 +1,12 @@
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="../../assets/brand/doc-strip-mobile-light.jpg">
+    <source media="(max-width: 640px)" srcset="../../assets/brand/doc-strip-mobile-dark.jpg">
+    <source media="(prefers-color-scheme: light)" srcset="../../assets/brand/doc-strip-light.jpg">
+    <img src="../../assets/brand/doc-strip-dark.jpg" alt="Coherence-Telephone documentation" width="100%">
+  </picture>
+</p>
+
 # Coherence-Telephone: recent scientific breakthroughs to inform the overhaul
 
 > **Historical source note.** Section 0 describes the public repo at commit `3ca03c7`, before the 28 December 2026 overhaul. It is not a description of the current active documentation. Current claims: [`../../README.md`](../../README.md) and [`../STATUS.md`](../STATUS.md).
