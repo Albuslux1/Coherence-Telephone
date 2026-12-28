@@ -1,0 +1,24 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  honest-simulation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -r simulation/requirements.txt
+      - name: Run honest simulation
+        run: python simulation/run_all.py
+      - name: Tests
+        run: python -m pytest -q simulation/tests
+      - name: Build showcase data
+        run: python scripts/build_showcase.py
+      - name: Internal links
+        run: python scripts/check_links.py

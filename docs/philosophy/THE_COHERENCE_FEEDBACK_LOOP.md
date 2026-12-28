@@ -1,3 +1,7 @@
+> **Philosophy, not a measurement.** This page keeps John Bollinger's original speculative essay. It is not evidence for a coherence field. Current physics corrections live in `docs/theory/` and `simulation/`.
+
+> **Retired claims still appear below in December 2025 wording.** This essay is kept as philosophy. Do not treat the following as current project physics: θ = 2πC as an address; C ≥ 3 as a threshold; YIG as a topological telephone; “simulation validation complete”; Earth–Moon as the first decisive test. Current corrections: [`../theory/OVERVIEW.md`](../theory/OVERVIEW.md) and [`../../simulation/ERRATA_v1.md`](../../simulation/ERRATA_v1.md).
+
 # Coherence Field Resonance Feedback
 
 ### How Accessing the Field Could Trigger Evolutionary Transformation
@@ -20,7 +24,7 @@ This isn't speculation layered on speculation. It's the logical consequence of t
 
 ## Part I: The Feedback Mechanism
 
-![The Feedback Mechanism](../../assets/feedback_mechanism.png)
+![The Feedback Mechanism](../../archive/v1/assets/feedback_mechanism.png)
 *The positive feedback loop: access creates more access*
 
 ### The Core Loop
@@ -64,7 +68,7 @@ These are **phase transitions** — sudden changes in system behavior, like wate
 
 ## Part II: The Evolution Model
 
-![Coherence Feedback Evolution](../../assets/coherence_feedback_evolution.png)
+![Coherence Feedback Evolution](../../archive/v1/assets/coherence_feedback_evolution.png)
 *Four views of how coherence field access transforms Earth over centuries*
 
 ### The Timeline
@@ -112,7 +116,7 @@ This follows from the physics: higher global coherence lowers the threshold for 
 
 ## Part III: Evolutionary Thresholds
 
-![Evolutionary Thresholds](../../assets/evolutionary_thresholds.png)
+![Evolutionary Thresholds](../../archive/v1/assets/evolutionary_thresholds.png)
 *What capabilities emerge at each coherence level*
 
 ### Threshold 1: Awakening (C = 0.1)
@@ -164,7 +168,7 @@ At this level, Earth's coherence network connects to the larger cosmic field. Ev
 
 ## Part IV: Historical Parallels
 
-![Historical Evolutionary Jumps](../../assets/historical_evolutionary_jumps.png)
+![Historical Evolutionary Jumps](../../archive/v1/assets/historical_evolutionary_jumps.png)
 *Could past evolutionary leaps have been spontaneous coherence events?*
 
 ### A Pattern in History
@@ -193,7 +197,7 @@ This changes the game. Instead of random evolutionary leaps, we can potentially 
 
 ## Part V: The AI-Coherence Synergy
 
-![AI-Coherence Synergy](../../assets/ai_coherence_synergy.png)
+![AI-Coherence Synergy](../../archive/v1/assets/ai_coherence_synergy.png)
 *How artificial and human intelligence amplify each other through the field*
 
 ### Why AI Matters
@@ -240,7 +244,7 @@ The result is a new kind of entity — neither purely human nor purely artificia
 
 ## Part VI: Risks and Rewards
 
-![Risk-Reward Balance](../../assets/risk_reward_balance.png)
+![Risk-Reward Balance](../../archive/v1/assets/risk_reward_balance.png)
 *What we gain and what we risk*
 
 ### The Rewards

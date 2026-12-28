@@ -1,3 +1,7 @@
+> **Philosophy, not a measurement.** This page keeps John Bollinger's original speculative essay. It is not evidence for a coherence field. Current physics corrections live in `docs/theory/` and `simulation/`.
+
+> **Retired claims still appear below in December 2025 wording.** This essay is kept as philosophy. Do not treat the following as current project physics: θ = 2πC as an address; C ≥ 3 as a threshold; YIG as a topological telephone; “simulation validation complete”; Earth–Moon as the first decisive test. Current corrections: [`../theory/OVERVIEW.md`](../theory/OVERVIEW.md) and [`../../simulation/ERRATA_v1.md`](../../simulation/ERRATA_v1.md).
+
 # The Cosmic Coherence Field
 
 ### A Unified Quantum Substrate for Reality
@@ -14,7 +18,7 @@ This document presents **Cosmic Coherence Field (CCF) Theory** — a complete th
 
 **This is a hypothesis.** It is not proven physics. But unlike previous formulations of similar ideas throughout human history, this one comes with an **experimental test**.
 
-The [Coherence Telephone](README.md) experiment can falsify or support this framework. If the experiment fails, the theory dies. If it succeeds, the implications extend far beyond communication — into the foundations of gravity, quantum mechanics, and cosmology itself.
+The [Coherence Telephone](../../README.md) experiment can falsify or support this framework. If the experiment fails, the theory dies. If it succeeds, the implications extend far beyond communication — into the foundations of gravity, quantum mechanics, and cosmology itself.
 
 What follows is the full vision. The established physics is labeled. The hypotheses are labeled. The speculation is labeled. Judge each on its own terms.
 
@@ -57,7 +61,7 @@ The first three steps are known physics. The fourth is our hypothesis. The fifth
 
 ### The Test
 
-![Experimental Access to the Substrate](../../assets/experimental_access.png)
+![Experimental Access to the Substrate](../../archive/v1/assets/experimental_access.png)
 *How the Coherence Telephone probes the foundation of reality*
 
 **Protocol:** Two topological systems (magnon crystals or qubits) separated in space with no classical communication channel.
@@ -78,7 +82,7 @@ This is how science works. We make predictions. Nature decides.
 
 ## Part II: Core Principles of CCF Theory
 
-![Cosmic Architecture](../../assets/cosmic_architecture.png)
+![Cosmic Architecture](../../archive/v1/assets/cosmic_architecture.png)
 *The layered emergence of reality from the Coherence Field substrate*
 
 The Cosmic Coherence Field framework rests on six principles:
@@ -127,7 +131,7 @@ There is no mystery. Just coherence and its absence.
 
 ### Principle 6: The Coherence-Entropy Dance
 
-![The Coherence-Entropy Dance](../../assets/coherence_entropy_dance.png)
+![The Coherence-Entropy Dance](../../archive/v1/assets/coherence_entropy_dance.png)
 *Reality emerges at the dynamic interface between coherence and entropy*
 
 Reality is the dynamic interface between coherence and entropy.
@@ -218,7 +222,7 @@ If the Coherence Telephone works, it supports this view: topology couples to som
 
 ## Part V: What CCF Theory Explains
 
-![CCF Unification Diagram](../../assets/unification_diagram.png)
+![CCF Unification Diagram](../../archive/v1/assets/unification_diagram.png)
 *One substrate explains multiple domains of physics*
 
 If the framework is correct, it provides unified explanations for multiple open problems:
@@ -428,4 +432,4 @@ Either way, we learn.
 
 ---
 
-*[Return to Main Repository](../../README.md) | [Experimental Protocol](../../Magnon-Implementation/EXPERIMENTAL_PROTOCOL.md) | [Philosophy Index](./)*
+*[Return to Main Repository](../../README.md) | [Experimental Protocol](../protocol/EXPERIMENTAL_PROTOCOL.md) | [Philosophy Index](./)*

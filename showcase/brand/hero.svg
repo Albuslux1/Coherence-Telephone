@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">Coherence Telephone</title>
+  <desc id="desc">A speculative thought experiment about a coherence field, presented as a falsifiable laboratory test.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050814"/>
+      <stop offset="0.55" stop-color="#0a1630"/>
+      <stop offset="1" stop-color="#12081c"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3ee0ff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#3ee0ff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ff4fd8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#3ee0ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#3ee0ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="420" fill="url(#bg)"/>
+  <g opacity="0.18" stroke="#3ee0ff" stroke-width="0.6">
+    <path d="M0 70 H1280 M0 140 H1280 M0 210 H1280 M0 280 H1280 M0 350 H1280"/>
+    <path d="M80 0 V420 M200 0 V420 M320 0 V420 M440 0 V420 M560 0 V420 M680 0 V420 M800 0 V420 M920 0 V420 M1040 0 V420 M1160 0 V420"/>
+  </g>
+  <circle cx="250" cy="210" r="120" fill="url(#glow)"/>
+  <circle cx="1030" cy="210" r="120" fill="url(#glow)"/>
+  <g fill="none" stroke="#3ee0ff" stroke-width="1.6">
+    <circle cx="250" cy="210" r="54"/>
+    <circle cx="250" cy="210" r="78" opacity="0.45"/>
+    <circle cx="1030" cy="210" r="54"/>
+    <circle cx="1030" cy="210" r="78" opacity="0.45"/>
+  </g>
+  <g fill="none" stroke="#ffb347" stroke-width="1.2" opacity="0.85">
+    <ellipse cx="250" cy="210" rx="92" ry="28"/>
+    <ellipse cx="1030" cy="210" rx="92" ry="28"/>
+  </g>
+  <circle cx="250" cy="210" r="8" fill="#e8eefc"/>
+  <circle cx="1030" cy="210" r="8" fill="#e8eefc"/>
+  <rect x="340" y="206" width="600" height="8" fill="url(#beam)" filter="url(#soft)"/>
+  <path d="M360 210 H920" stroke="#3ee0ff" stroke-width="1.4" stroke-dasharray="6 10" opacity="0.8"/>
+  <text x="250" y="318" text-anchor="middle" fill="#8aa0c2" font-family="Inter, Segoe UI, sans-serif" font-size="14" letter-spacing="3">NODE A</text>
+  <text x="1030" y="318" text-anchor="middle" fill="#8aa0c2" font-family="Inter, Segoe UI, sans-serif" font-size="14" letter-spacing="3">NODE B</text>
+  <text x="640" y="78" text-anchor="middle" fill="#3ee0ff" font-family="Inter, Segoe UI, sans-serif" font-size="15" letter-spacing="6">SPECULATIVE THOUGHT EXPERIMENT</text>
+  <text x="640" y="132" text-anchor="middle" fill="#e8eefc" font-family="Inter, Segoe UI, sans-serif" font-size="54" font-weight="700">COHERENCE TELEPHONE</text>
+  <text x="640" y="168" text-anchor="middle" fill="#ffb347" font-family="Inter, Segoe UI, sans-serif" font-size="18">Suppose the vacuum has been listening the whole time.</text>
+  <text x="640" y="192" text-anchor="middle" fill="#e8eefc" font-family="Inter, Segoe UI, sans-serif" font-size="16">We just learned its frequency.</text>
+  <g font-family="Inter, Segoe UI, sans-serif" font-size="13" fill="#e8eefc">
+    <rect x="392" y="352" width="150" height="28" rx="14" fill="#0d1424" stroke="#3ee0ff"/>
+    <text x="467" y="371" text-anchor="middle">NO EVIDENCE YET</text>
+    <rect x="556" y="352" width="168" height="28" rx="14" fill="#0d1424" stroke="#ffb347"/>
+    <text x="640" y="371" text-anchor="middle">HONEST SIMULATION</text>
+    <rect x="738" y="352" width="150" height="28" rx="14" fill="#0d1424" stroke="#ff4fd8"/>
+    <text x="813" y="371" text-anchor="middle">CAN FAIL</text>
+  </g>
+</svg>
