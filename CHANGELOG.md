@@ -1,4 +1,21 @@
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="assets/brand/doc-strip-mobile-light.jpg">
+    <source media="(max-width: 640px)" srcset="assets/brand/doc-strip-mobile-dark.jpg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/brand/doc-strip-light.jpg">
+    <img src="assets/brand/doc-strip-dark.jpg" alt="Coherence-Telephone documentation" width="100%">
+  </picture>
+</p>
+
 # Changelog
+
+## [3.1.0] — 28 December 2026
+
+### Changed
+- Visual redesign only: cinematic README banner, immersive local showcase, matching palette on documentation strips and simulation figures.
+- Factorial figure now uses a signed linear axis so negative sigma values stay readable.
+- Sensitivity figure title now describes a simulated null bound, not a working link.
+- Showcase figures stay fully visible on a phone; opening a figure keeps labels at a readable size.
 
 ## [3.0.0] — 28 December 2026
 

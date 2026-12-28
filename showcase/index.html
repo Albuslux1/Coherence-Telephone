@@ -5,124 +5,447 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Coherence Telephone — local showcase</title>
   <style>
+    @font-face { font-family: Orbitron; src: url("fonts/Orbitron-ExtraBold.ttf") format("truetype"); font-weight: 800; font-display: swap; }
+    @font-face { font-family: Orbitron; src: url("fonts/Orbitron-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+    @font-face { font-family: Rajdhani; src: url("fonts/Rajdhani-Medium.ttf") format("truetype"); font-weight: 500; font-display: swap; }
+    @font-face { font-family: Rajdhani; src: url("fonts/Rajdhani-SemiBold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+    @font-face { font-family: Rajdhani; src: url("fonts/Rajdhani-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+    @font-face { font-family: "Exo 2"; src: url("fonts/Exo2-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+    @font-face { font-family: "Exo 2"; src: url("fonts/Exo2-SemiBold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+    @font-face { font-family: "JetBrains Mono"; src: url("fonts/JetBrainsMono-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+    @font-face { font-family: "JetBrains Mono"; src: url("fonts/JetBrainsMono-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+
     :root {
-      --bg: #050814;
-      --panel: #0d1424;
-      --line: #1c2a44;
-      --text: #e8eefc;
-      --muted: #8aa0c2;
-      --cyan: #3ee0ff;
-      --amber: #ffb347;
-      --magenta: #ff4fd8;
+      --void: #03050c;
+      --panel: rgba(8, 14, 28, 0.82);
+      --line: rgba(62, 232, 255, 0.22);
+      --line-strong: rgba(62, 232, 255, 0.55);
+      --text: #eaf3ff;
+      --muted: #93a8c9;
+      --cyan: #3ee8ff;
+      --violet: #b48cff;
+      --amber: #ffba5c;
       --lime: #7dffb3;
+      --danger: #ff5d73;
     }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      font-family: Inter, "Segoe UI", sans-serif;
-      background:
-        radial-gradient(1200px 500px at 10% -10%, rgba(62,224,255,.12), transparent 50%),
-        radial-gradient(900px 400px at 100% 0%, rgba(255,79,216,.10), transparent 45%),
-        var(--bg);
       color: var(--text);
+      font-family: "Exo 2", "Segoe UI", sans-serif;
+      background:
+        radial-gradient(900px 420px at 8% -8%, rgba(62,232,255,.14), transparent 55%),
+        radial-gradient(800px 380px at 100% 0%, rgba(180,140,255,.12), transparent 50%),
+        var(--void);
+      min-height: 100vh;
     }
-    header {
-      padding: 28px 6vw 12px;
+    body::before {
+      content: "";
+      position: fixed; inset: 0; pointer-events: none; z-index: 0;
+      background-image:
+        linear-gradient(rgba(62,232,255,.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(62,232,255,.035) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: linear-gradient(180deg, rgba(0,0,0,.55), transparent 70%);
+    }
+    .scan {
+      position: fixed; inset: 0; pointer-events: none; z-index: 1;
+      background: linear-gradient(180deg, transparent, rgba(62,232,255,.045), transparent);
+      background-size: 100% 220%;
+      animation: scan 9s linear infinite;
+      opacity: .55;
+    }
+    @keyframes scan { from { background-position: 0 -40%; } to { background-position: 0 140%; } }
+    @keyframes ken { from { transform: scale(1.02); } to { transform: scale(1.07) translateX(-1.2%); } }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+    .hero {
+      position: relative;
+      min-height: min(92vh, 860px);
+      display: grid;
+      align-items: end;
+      overflow: hidden;
+      isolation: isolate;
+    }
+    .hero-art {
+      position: absolute; inset: 0;
+      width: 100%; height: 100%;
+      object-fit: cover;
+      object-position: center 42%;
+      filter: saturate(1.08) contrast(1.05);
+      animation: ken 22s ease-in-out infinite alternate;
+      transform-origin: 62% 46%;
+    }
+    .hero-stamp {
+      position: absolute; z-index: 2;
+      top: 18px; right: 4vw;
+      font-family: Rajdhani, sans-serif;
+      font-weight: 700;
+      letter-spacing: .16em;
+      font-size: 12px;
+      color: #d7e6f7;
+      padding: 7px 10px;
+      border: 1px solid rgba(62,232,255,.45);
+      background: rgba(3,5,12,.72);
+    }
+    .hero::after {
+      content: "";
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(90deg, rgba(3,5,12,.42) 0%, rgba(3,5,12,.18) 36%, transparent 62%),
+        linear-gradient(180deg, rgba(3,5,12,.55) 0%, rgba(3,5,12,.18) 38%, rgba(3,5,12,.78) 78%, var(--void) 100%),
+        radial-gradient(ellipse at 50% 78%, rgba(3,5,12,.15), rgba(3,5,12,.72) 70%);
+    }
+    .hero-copy {
+      position: relative; z-index: 2;
+      padding: 8vh 6vw 48px;
+      max-width: 1100px;
+      background: linear-gradient(90deg, rgba(3,5,12,.82) 0%, rgba(3,5,12,.48) 62%, transparent 100%);
+    }
+    .kicker {
+      font-family: Rajdhani, sans-serif;
+      letter-spacing: .34em;
+      font-size: 13px;
+      color: var(--cyan);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 10px 0 8px;
+      font-family: Orbitron, sans-serif;
+      font-weight: 800;
+      font-size: clamp(34px, 6.4vw, 78px);
+      letter-spacing: .04em;
+      line-height: 1.05;
+      text-shadow: 0 2px 18px rgba(0,0,0,.92), 0 0 22px rgba(3,5,12,.85), 0 0 28px rgba(62,232,255,.22);
+    }
+    .tag {
+      margin: 0;
+      font-family: Rajdhani, sans-serif;
+      font-size: clamp(20px, 2.4vw, 30px);
+      color: var(--amber);
+      font-weight: 500;
+    }
+    .subtag { margin: 8px 0 0; color: var(--muted); max-width: 62ch; line-height: 1.5; }
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .chip {
+      font-family: Rajdhani, sans-serif;
+      font-weight: 700;
+      letter-spacing: .12em;
+      font-size: 13px;
+      padding: 7px 12px;
+      border: 1px solid var(--line-strong);
+      background: rgba(4, 8, 18, .62);
+    }
+    .chip.amber { border-color: rgba(255,186,92,.7); color: var(--amber); }
+    .chip.violet { border-color: rgba(180,140,255,.7); color: var(--violet); }
+    .chip.cyan { color: var(--cyan); }
+    .art-note {
+      margin-top: 16px;
+      font-size: 12px;
+      color: var(--muted);
+      letter-spacing: .04em;
+    }
+
+    nav.hud {
+      position: sticky; top: 0; z-index: 5;
+      display: flex; gap: 8px; flex-wrap: wrap;
+      padding: 12px 6vw;
+      background: rgba(3,5,12,.86);
       border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(12px);
     }
-    .kicker { color: var(--cyan); letter-spacing: .28em; font-size: 12px; }
-    h1 { margin: 8px 0 6px; font-size: clamp(32px, 5vw, 56px); }
-    .tag { color: var(--amber); margin: 0; }
-    .status {
-      display: inline-block; margin-top: 14px; padding: 6px 12px;
-      border: 1px solid var(--amber); border-radius: 999px; color: var(--amber); font-size: 13px;
+    nav.hud a {
+      color: var(--text); text-decoration: none;
+      font-family: Rajdhani, sans-serif;
+      font-weight: 700; letter-spacing: .14em; font-size: 13px;
+      padding: 8px 12px;
+      border: 1px solid var(--line);
+      background: rgba(8,14,28,.7);
     }
-    nav { display: flex; gap: 10px; flex-wrap: wrap; padding: 16px 6vw; }
-    nav a {
-      color: var(--text); text-decoration: none; border: 1px solid var(--line);
-      padding: 8px 12px; border-radius: 10px; background: rgba(13,20,36,.8);
+    nav.hud a:hover, nav.hud a:focus-visible { border-color: var(--cyan); color: var(--cyan); outline: none; }
+
+    main { position: relative; z-index: 2; padding: 22px 6vw 56px; display: grid; gap: 22px; }
+    .panel {
+      position: relative;
+      background: linear-gradient(180deg, rgba(10,16,32,.92), rgba(6,10,20,.94));
+      border: 1px solid var(--line);
+      padding: 22px 22px 20px;
+      scroll-margin-top: 72px;
+      animation: rise .55s ease both;
     }
-    main { padding: 8px 6vw 48px; display: grid; gap: 18px; }
-    section {
-      background: linear-gradient(180deg, rgba(13,20,36,.95), rgba(8,12,22,.95));
-      border: 1px solid var(--line); border-radius: 18px; padding: 20px;
+    .panel::before, .panel::after {
+      content: "";
+      position: absolute; width: 14px; height: 14px;
+      border: 1.5px solid var(--cyan);
     }
-    h2 { margin: 0 0 10px; font-size: 22px; }
-    p, li { color: var(--muted); line-height: 1.55; }
+    .panel::before { top: -1px; left: -1px; border-right: 0; border-bottom: 0; }
+    .panel::after { right: -1px; bottom: -1px; border-left: 0; border-top: 0; }
+    h2 {
+      margin: 0 0 12px;
+      font-family: Orbitron, sans-serif;
+      font-size: clamp(16px, 2vw, 22px);
+      letter-spacing: .08em;
+      font-weight: 700;
+    }
+    p, li { color: var(--muted); line-height: 1.6; }
+    code { font-family: "JetBrains Mono", monospace; color: var(--cyan); font-size: .92em; }
+
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
     .metric {
-      border: 1px solid var(--line); border-radius: 14px; padding: 14px; background: #09101d;
+      border: 1px solid var(--line);
+      background: rgba(4, 9, 20, .88);
+      padding: 14px 14px 12px;
+      min-height: 108px;
     }
-    .metric b { display: block; color: var(--cyan); font-size: 26px; margin-top: 6px; }
-    .figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
-    figure { margin: 0; }
-    img { width: 100%; border-radius: 12px; border: 1px solid var(--line); background: #070b14; }
-    figcaption { color: var(--muted); font-size: 13px; margin-top: 6px; }
+    .metric span {
+      display: block;
+      font-family: Rajdhani, sans-serif;
+      letter-spacing: .12em;
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .metric b {
+      display: block;
+      margin-top: 10px;
+      font-family: "JetBrains Mono", monospace;
+      color: var(--cyan);
+      font-size: clamp(22px, 2.4vw, 30px);
+      font-weight: 700;
+    }
+    .metric.hedge b { color: var(--amber); }
+    .metric.hedge small { color: var(--amber); }
+    .metric small { display: block; margin-top: 6px; color: var(--muted); font-size: 12px; }
+
     table { width: 100%; border-collapse: collapse; font-size: 14px; }
-    th, td { border-bottom: 1px solid var(--line); padding: 8px; text-align: left; color: var(--muted); }
-    th { color: var(--text); }
-    footer { padding: 0 6vw 32px; color: var(--muted); font-size: 13px; }
+    th, td { border-bottom: 1px solid rgba(62,232,255,.12); padding: 10px 8px; text-align: left; }
+    th { font-family: Rajdhani, sans-serif; letter-spacing: .1em; color: var(--text); font-size: 13px; }
+    td { color: var(--muted); }
+    td.num, th.num { font-family: "JetBrains Mono", monospace; color: var(--cyan); }
+
+    .figs { display: grid; grid-template-columns: 1fr; gap: 22px; }
+    .fig-hint { display: none; }
+    figure {
+      margin: 0;
+      background: #050814;
+      border: 1px solid var(--line);
+      padding: 12px;
+      overflow-x: auto;
+    }
+    figure img {
+      width: 100%;
+      height: auto;
+      display: block;
+      cursor: zoom-in;
+      background: #070b14;
+    }
+    figure .inspect {
+      display: none;
+      margin-top: 8px;
+      font-family: Rajdhani, sans-serif;
+      letter-spacing: .12em;
+      font-size: 12px;
+      color: var(--cyan);
+    }
+    figcaption {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.45;
+    }
+    figcaption strong { color: var(--text); font-weight: 600; }
+
     .warn { color: var(--amber); }
+    footer {
+      position: relative; z-index: 2;
+      padding: 0 6vw 36px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    dialog {
+      border: 1px solid var(--line-strong);
+      background: #050814;
+      color: var(--text);
+      width: min(96vw, 1280px);
+      max-width: 96vw;
+      max-height: 96vh;
+      padding: 0;
+      overflow: hidden;
+    }
+    dialog[open] { display: flex; flex-direction: column; }
+    dialog::backdrop { background: rgba(0,0,0,.78); }
+    .lightbox-bar {
+      display: flex;
+      justify-content: flex-end;
+      padding: 10px 12px 0;
+      flex: 0 0 auto;
+    }
+    .lightbox-scroll {
+      overflow: auto;
+      padding: 8px 12px;
+      flex: 1 1 auto;
+      min-height: 0;
+    }
+    dialog img {
+      width: auto;
+      max-width: 100%;
+      max-height: calc(96vh - 108px);
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      object-fit: contain;
+    }
+    dialog p { margin: 0; padding: 0 12px 12px; flex: 0 0 auto; }
+    #lightbox-caption { color: var(--muted); }
+    .lightbox-hint {
+      display: none;
+      margin: 0;
+      padding: 0 12px 8px;
+      color: var(--cyan);
+      font-family: Rajdhani, sans-serif;
+      letter-spacing: .08em;
+      font-size: 13px;
+    }
+    #lightbox-zoom { display: none; margin-right: auto; }
+    .close {
+      margin: 0;
+      background: transparent;
+      color: var(--cyan);
+      border: 1px solid var(--line-strong);
+      font-family: Rajdhani, sans-serif;
+      letter-spacing: .12em;
+      padding: 6px 10px;
+      cursor: pointer;
+    }
+
+    @media (min-width: 1100px) {
+      .figs { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 860px) {
+      .hero { min-height: auto; display: block; }
+      .hero-art { position: relative; height: 240px; object-position: center 48%; }
+      .hero::after { display: none; }
+      .hero-copy { padding: 22px 5vw 28px; background: var(--void); }
+      table { font-size: 13px; }
+      th, td { padding: 8px 6px; }
+      .fig-hint { display: block; }
+      figure img { width: 100%; max-width: 100%; }
+      figure .inspect { display: block; }
+      dialog {
+        width: 100vw;
+        max-width: 100vw;
+        height: 100dvh;
+        max-height: 100dvh;
+      }
+      dialog img {
+        width: 100%;
+        max-width: 100%;
+        max-height: none;
+      }
+      dialog.labels img {
+        width: 980px;
+        max-width: none;
+      }
+      .lightbox-hint, #lightbox-zoom { display: block; }
+    }
+    @media (max-width: 560px) {
+      h1 { letter-spacing: .02em; }
+      .kicker { letter-spacing: .18em; }
+      .hero-stamp { top: 10px; right: 10px; left: 10px; text-align: center; letter-spacing: .1em; }
+      nav.hud { padding: 10px 4vw; }
+      main { padding: 16px 4vw 40px; }
+      .panel { padding: 16px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .scan, .hero-art, .panel { animation: none !important; }
+      .scan { display: none; }
+      .hero-art { transform: none; }
+    }
   </style>
 </head>
 <body>
-  <header>
-    <img src="brand/hero.svg" alt="Coherence Telephone hero" style="width:100%;border-radius:16px;border:1px solid #1c2a44;margin-bottom:16px">
-    <div class="kicker">LOCAL SHOWCASE · NOT DEPLOYED</div>
-    <h1>Coherence Telephone</h1>
-    <p class="tag">Suppose the vacuum has been listening the whole time. The experiment asks whether that sentence is true.</p>
-    <div class="status">No experimental evidence yet · honest simulation · can fail</div>
+  <div class="scan" aria-hidden="true"></div>
+  <header class="hero">
+    <img class="hero-art" src="brand/hero-art-web.jpg" alt="Artistic illustration of two ringed resonance forms linked by cyan-to-violet waves. Not a real device or laboratory result.">
+    <div class="hero-stamp">ARTISTIC ILLUSTRATION · NOT A DEVICE OR RESULT</div>
+    <div class="hero-copy">
+      <div class="kicker">LOCAL SHOWCASE · NOT DEPLOYED · ARTISTIC ILLUSTRATION</div>
+      <h1>COHERENCE<br>TELEPHONE</h1>
+      <p class="tag">How E.T. Learned to phone home</p>
+      <p class="subtag">Suppose the vacuum has been listening the whole time. We just learned its frequency. The experiment asks whether that sentence is true.</p>
+      <div class="chips">
+        <span class="chip cyan">NO EVIDENCE YET</span>
+        <span class="chip amber">HONEST SIMULATION</span>
+        <span class="chip violet">CAN FAIL</span>
+      </div>
+      <p class="art-note">Hero art is an illustration. It is not a photograph of hardware, and it is not evidence of a link.</p>
+    </div>
   </header>
-  <nav>
-    <a href="#results">Results</a>
-    <a href="#figures">Figures</a>
-    <a href="#timing">Timing</a>
-    <a href="#limits">Limits</a>
+  <nav class="hud" aria-label="Showcase sections">
+    <a href="#results">RESULTS</a>
+    <a href="#figures">FIGURES</a>
+    <a href="#timing">TIMING</a>
+    <a href="#limits">LIMITS</a>
   </nav>
   <main>
-    <section>
-      <h2>What this page is</h2>
-      <p>John Bollinger's speculative thought experiment, shown with the honest simulation. Every number below is read from <code>data/results.js</code>, which is generated from <code>simulation/results/results.json</code>. This page is opened locally. It is not a detection of a coherence field.</p>
+    <section class="panel">
+      <h2>WHAT THIS PAGE IS</h2>
+      <p>John Bollinger's speculative thought experiment, shown with the honest simulation. Every number below is read from <code>data/results.js</code>, which is generated from <code>simulation/results/results.json</code>. This page is opened locally. It is not a detection of a coherence field, and it does not claim faster-than-light or instantaneous signalling.</p>
     </section>
-    <section id="results">
-      <h2>Actual simulation results</h2>
+    <section class="panel" id="results">
+      <h2>ACTUAL SIMULATION RESULTS</h2>
       <div class="grid" id="metrics"></div>
     </section>
-    <section>
-      <h2>2×2 contrast (simulation template)</h2>
+    <section class="panel">
+      <h2>2×2 CONTRAST (SIMULATION TEMPLATE)</h2>
       <table id="factorial"></table>
     </section>
-    <section id="figures">
-      <h2>Figures from the last run</h2>
+    <section class="panel" id="figures">
+      <h2>FIGURES FROM THE LAST RUN</h2>
+      <p>Open a figure to inspect it. These plots illustrate a test bench. They are not laboratory data.</p>
+      <p class="fig-hint">On a narrow screen, each figure is shown in full. Open it for the complete plot, then use Read labels if you need a larger view.</p>
       <div class="figs">
-        <figure><img src="figures/fig1_chern_numbers.png" alt="Chern numbers"><figcaption>Honeycomb model: only C = ±1.</figcaption></figure>
-        <figure><img src="figures/fig2_v1_protocol_confound.png" alt="Confound"><figcaption>Field detuning fakes the old topology contrast.</figcaption></figure>
-        <figure><img src="figures/fig3_factorial_2x2.png" alt="Factorial"><figcaption>2×2 design plus dummy load.</figcaption></figure>
-        <figure><img src="figures/fig4_sensitivity_bound.png" alt="Sensitivity"><figcaption>How small a coupling a null can bound.</figcaption></figure>
-        <figure><img src="figures/fig5_timing_1km.png" alt="Timing"><figcaption>1 km spacelike test.</figcaption></figure>
-        <figure><img src="figures/fig6_timing_budget.png" alt="Budget"><figcaption>Ringdown depends on mode and temperature.</figcaption></figure>
-        <figure><img src="figures/fig7_dynamical_axion_local.png" alt="Axion"><figcaption>Local damped axion oscillator, not a link.</figcaption></figure>
-        <figure><img src="figures/fig8_cavity_coupling.png" alt="Cavity coupling"><figcaption>Published 1 mm YIG splittings. Literature input, not a link.</figcaption></figure>
-        <figure><img src="figures/fig9_phonon_leakage.png" alt="Phonon"><figcaption>Mechanical crosstalk is classical and frequency-sensitive.</figcaption></figure>
+        <figure><img src="figures/fig1_chern_numbers.png" alt="Chern numbers from the honeycomb model"><div class="inspect">OPEN TO INSPECT</div><figcaption><strong>Chern numbers.</strong> Honeycomb model: only C = ±1.</figcaption></figure>
+        <figure><img src="figures/fig2_v1_protocol_confound.png" alt="Classical leakage confound"><div class="inspect">OPEN TO INSPECT</div><figcaption><strong>v1 confound.</strong> Field detuning fakes the old topology contrast.</figcaption></figure>
+        <figure><img src="figures/fig3_factorial_2x2.png" alt="2x2 factorial design"><div class="inspect">OPEN TO INSPECT</div><figcaption><strong>2×2 design.</strong> Dummy load included. Signed bars keep negative sigma values on the axis.</figcaption></figure>
+        <figure><img src="figures/fig4_sensitivity_bound.png" alt="Sensitivity bound"><div class="inspect">OPEN TO INSPECT</div><figcaption><strong>Sensitivity.</strong> How small a coupling a null can bound.</figcaption></figure>
+        <figure><img src="figures/fig5_timing_1km.png" alt="1 km timing test"><div class="inspect">OPEN TO INSPECT</div><figcaption><strong>1 km timing.</strong> Spacelike window with independent clocks.</figcaption></figure>
+        <figure><img src="figures/fig6_timing_budget.png" alt="Timing budget"><div class="inspect">OPEN TO INSPECT</div><figcaption><strong>Timing budget.</strong> Ringdown depends on mode and temperature.</figcaption></figure>
+        <figure><img src="figures/fig7_dynamical_axion_local.png" alt="Local dynamical axion"><div class="inspect">OPEN TO INSPECT</div><figcaption><strong>Local axion mode.</strong> Damped oscillator, not a link.</figcaption></figure>
+        <figure><img src="figures/fig8_cavity_coupling.png" alt="Cavity coupling literature"><div class="inspect">OPEN TO INSPECT</div><figcaption><strong>Cavity coupling.</strong> Published 1 mm YIG splittings. Literature input, not a link.</figcaption></figure>
+        <figure><img src="figures/fig9_phonon_leakage.png" alt="Phonon leakage"><div class="inspect">OPEN TO INSPECT</div><figcaption><strong>Mechanical crosstalk.</strong> Classical and frequency-sensitive.</figcaption></figure>
       </div>
     </section>
-    <section id="timing">
-      <h2>1 km timing table</h2>
+    <section class="panel" id="timing">
+      <h2>1 KM TIMING TABLE</h2>
       <table id="timing-table"></table>
     </section>
-    <section id="limits">
-      <h2>Limits</h2>
+    <section class="panel" id="limits">
+      <h2>LIMITS</h2>
       <ul>
         <li class="warn">These plots illustrate a test bench. They are not laboratory data.</li>
         <li>Leakage levels and amplifier noise are assumptions.</li>
         <li>The hypothetical coupling defaults to zero and is phenomenological.</li>
         <li>Recent 2025–2026 papers inform hardware and materials. They do not prove the hypothesis.</li>
+        <li>No visual on this page is a measurement of a faster-than-light or instantaneous channel.</li>
       </ul>
     </section>
   </main>
   <footer>
-    Concept: John Bollinger (@AlbusLux1). Open this file locally from the repository. Nothing here is published to a server by this overhaul.
+    Concept: John Bollinger (@AlbusLux1). Open this file locally from the repository. Nothing here is published to a server by this redesign.
   </footer>
+  <dialog id="lightbox">
+    <div class="lightbox-bar">
+      <button type="button" class="close" id="lightbox-zoom">READ LABELS</button>
+      <button type="button" class="close" id="lightbox-close">CLOSE</button>
+    </div>
+    <p class="lightbox-hint" id="lightbox-hint">Full figure. Read labels enlarges it; scroll sideways if needed.</p>
+    <div class="lightbox-scroll"><img alt=""></div>
+    <p id="lightbox-caption"></p>
+  </dialog>
   <script src="data/results.js"></script>
   <script>
     const R = window.CT_RESULTS;
@@ -134,26 +457,48 @@
       const t = R.timing_1km;
       const f = R.factorial_2x2;
       const metrics = [
-        ["Chern values found", R.chern.magnon_C_values_found.join(", ")],
-        ["v1 confound", Math.abs(o.apparent_topology_contrast_dB).toFixed(1) + " dB"],
-        ["Isolated classical z", f.v2_isolated_classical_world["topology_effect_in_F-matched"].z.toFixed(1)],
-        ["Injected CF z", f.v2_isolated_with_hypothetical_CF["topology_effect_in_F-matched"].z.toFixed(1)],
-        ["1 h null bound", s.null_95CL_upper_limit_g_per_s_1h.toFixed(2) + " s⁻¹"],
-        ["Light-speed accuracy", (100 * t["classical, light-speed"].accuracy_at_spacelike_deadline).toFixed(1) + "%"],
+        ["CHERN VALUES FOUND", R.chern.magnon_C_values_found.join(", "), "honeycomb model"],
+        ["V1 CONFOUND", Math.abs(o.apparent_topology_contrast_dB).toFixed(1) + " dB", "classical leakage only"],
+        ["ISOLATED CLASSICAL Z", f.v2_isolated_classical_world["topology_effect_in_F-matched"].z.toFixed(1), "topology effect"],
+        ["INJECTED CF Z", f.v2_isolated_with_hypothetical_CF["topology_effect_in_F-matched"].z.toFixed(1), "recovery test, not a detection"],
+        ["1 H NULL BOUND", s.null_95CL_upper_limit_g_per_s_1h.toFixed(2) + " s⁻¹", "g_cf 95% CL"],
+        ["LIGHT-SPEED ACCURACY", (100 * t["classical, light-speed"].accuracy_at_spacelike_deadline).toFixed(1) + "%", "spacelike window"],
       ];
-      document.getElementById("metrics").innerHTML = metrics.map(([k,v]) =>
-        `<div class="metric">${k}<b>${v}</b></div>`).join("");
+      document.getElementById("metrics").innerHTML = metrics.map(([k,v,n]) =>
+        `<div class="metric${k === "INJECTED CF Z" ? " hedge" : ""}"><span>${k}</span><b>${v}</b><small>${n}</small></div>`).join("");
 
       const rows = ["tabletop_classical_world","tabletop_with_hypothetical_CF","v2_isolated_classical_world","v2_isolated_with_hypothetical_CF"];
       document.getElementById("factorial").innerHTML =
-        "<tr><th>Setup</th><th>Topology effect z</th></tr>" +
-        rows.map(name => `<tr><td>${name.replaceAll("_"," ")}</td><td>${f[name]["topology_effect_in_F-matched"].z.toFixed(1)}</td></tr>`).join("");
+        "<tr><th>Setup</th><th class='num'>Topology effect z</th></tr>" +
+        rows.map(name => `<tr><td>${name.replaceAll("_"," ")}</td><td class="num">${f[name]["topology_effect_in_F-matched"].z.toFixed(1)}</td></tr>`).join("");
 
       const worlds = ["no coupling","classical, light-speed","hypothetical instantaneous CF"];
       document.getElementById("timing-table").innerHTML =
-        "<tr><th>World</th><th>Accuracy in spacelike window</th><th>Accuracy at 6 µs</th></tr>" +
-        worlds.map(w => `<tr><td>${w}</td><td>${(100*t[w].accuracy_at_spacelike_deadline).toFixed(1)}%</td><td>${(100*t[w].accuracy_at_6us).toFixed(1)}%</td></tr>`).join("");
+        "<tr><th>World</th><th class='num'>Accuracy in spacelike window</th><th class='num'>Accuracy at 6 µs</th></tr>" +
+        worlds.map(w => `<tr><td>${w}</td><td class="num">${(100*t[w].accuracy_at_spacelike_deadline).toFixed(1)}%</td><td class="num">${(100*t[w].accuracy_at_6us).toFixed(1)}%</td></tr>`).join("")
+        + `<tr><td colspan="3">The instantaneous row is a hypothetical world used only to show that the timing test can tell the cases apart. It is not a measured channel.</td></tr>`;
     }
+
+    const box = document.getElementById("lightbox");
+    document.querySelectorAll(".figs figure").forEach(fig => {
+      fig.addEventListener("click", () => {
+        const img = fig.querySelector("img");
+        box.querySelector("img").src = img.src;
+        box.querySelector("img").alt = img.alt;
+        document.getElementById("lightbox-caption").textContent = fig.querySelector("figcaption").innerText;
+        box.classList.remove("labels");
+        document.getElementById("lightbox-zoom").textContent = "READ LABELS";
+        box.showModal();
+        box.querySelector(".lightbox-scroll").scrollTo(0, 0);
+      });
+    });
+    document.getElementById("lightbox-zoom").addEventListener("click", () => {
+      const zoomed = box.classList.toggle("labels");
+      document.getElementById("lightbox-zoom").textContent = zoomed ? "FIT FIGURE" : "READ LABELS";
+      box.querySelector(".lightbox-scroll").scrollTo(0, 0);
+    });
+    document.getElementById("lightbox-close").addEventListener("click", () => box.close());
+    box.addEventListener("click", (ev) => { if (ev.target === box) box.close(); });
   </script>
 </body>
 </html>

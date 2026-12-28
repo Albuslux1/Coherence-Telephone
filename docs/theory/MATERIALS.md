@@ -1,3 +1,12 @@
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="../../assets/brand/doc-strip-mobile-light.jpg">
+    <source media="(max-width: 640px)" srcset="../../assets/brand/doc-strip-mobile-dark.jpg">
+    <source media="(prefers-color-scheme: light)" srcset="../../assets/brand/doc-strip-light.jpg">
+    <img src="../../assets/brand/doc-strip-dark.jpg" alt="Coherence-Telephone documentation" width="100%">
+  </picture>
+</p>
+
 # Materials
 
 YIG remains the right **first** platform because room-temperature cavity magnonics is mature and cheap. It is a leakage-bounding platform. It is not a switchable Chern-3 crystal.
