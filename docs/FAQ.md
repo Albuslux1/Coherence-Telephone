@@ -9,7 +9,7 @@
 
 # FAQ
 
-**John Bollinger (@AlbusLux1)** · updated 28 December 2026
+**John Bollinger (@AlbusLux1)** · updated 29 December 2026
 
 The December 2025 FAQ is archived at [`../archive/docs-dec-2025/FAQ/FAQ.md`](../archive/docs-dec-2025/FAQ/FAQ.md). These answers replace it.
 
@@ -47,7 +47,7 @@ Any arrival before d/c is superluminal. A 1 km baseline with microsecond timing 
 
 ## 9. What is g?
 
-The hypothetical coupling is `g_cf`, reported in s⁻¹ or as 2g/κ, or as a leakage-equivalent dB bound. Particle-physics axion limits (ADMX, CAPP, CAST, OSQAR) constrain a different coupling. They do not constrain this hypothesis, and this hypothesis should not borrow their units.
+The hypothetical coupling is `g_cf`, reported in s⁻¹ or as 2g/κ, or as a leakage-equivalent dB bound. Particle-physics axion limits constrain a different coupling. If the carrier is identified with a standard propagating ALP or dark photon, those limits apply after a geometry-dependent conversion. If the carrier is John's nonlocal Coherence Field, they do not automatically apply. The conversion and the windows are in [`transmission/LIMITS.md`](transmission/LIMITS.md). Do not borrow GeV⁻¹ units without that conversion.
 
 ## 10. What did the 2025 MnBi₂Te₄ Nature paper show?
 
@@ -68,3 +68,7 @@ In [`philosophy/`](philosophy/README.md), labelled as philosophy.
 ## 14. Where is the old work?
 
 In [`../archive/`](../archive/README.md).
+
+## 15. Where is the plan to build a real telephone?
+
+In [`transmission/OVERVIEW.md`](transmission/OVERVIEW.md). The carrier is the Coherence Field. Entanglement is not the carrier. An ordinary microwave link is a leakage check, not the device.

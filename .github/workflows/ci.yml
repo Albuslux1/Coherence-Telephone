@@ -16,6 +16,8 @@ jobs:
         run: pip install -r simulation/requirements.txt
       - name: Run honest simulation
         run: python simulation/run_all.py
+      - name: Limit tables
+        run: python simulation/run_limits.py
       - name: Tests
         run: python -m pytest -q simulation/tests
       - name: Build showcase data

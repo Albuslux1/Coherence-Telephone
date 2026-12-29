@@ -9,6 +9,17 @@
 
 # Changelog
 
+## [3.2.0] — 29 December 2026
+
+### Added
+- Transmission-plan section in `docs/transmission/`: overview, John's corrected plan, theory, limits, and hardware.
+- Reproducible limit and link-budget code in `simulation/ct2/limits.py`, with tests. The honest simulation results are unchanged.
+- Note that the honest simulation's `n_add` term sits about 80 times below the 300 K thermal noise PSD.
+
+### Changed
+- README, roadmap, FAQ, status, references, and the local showcase now point at the transmission plan.
+- Preferred-frame changes to the Principle of Temporal Integrity are labelled as proposals for John's approval.
+
 ## [3.1.0] — 28 December 2026
 
 ### Changed

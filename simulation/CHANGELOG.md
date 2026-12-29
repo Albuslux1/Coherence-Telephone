@@ -9,6 +9,10 @@
 
 # Simulation changelog
 
+## 29 December 2026
+- Added `ct2/limits.py` and `run_limits.py` for transmission-plan conversions and link budgets.
+- Documented the `n_add` versus thermal-noise comparison. Honest-simulation results are unchanged.
+
 ## 28 December 2026
 - Moved from `v2_honest_simulation/` to `simulation/`.
 - Restyled figures.

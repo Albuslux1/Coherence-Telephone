@@ -1,0 +1,179 @@
+{
+  "geometry": {
+    "f0_Hz": 5000000000.0,
+    "radius_m": 0.022948505567082354,
+    "height_m": 0.03,
+    "volume_m3": 4.9634076472730146e-05,
+    "C010": 0.691660276120148,
+    "B0_YIG_T": 0.17857142857142858,
+    "wavelength_m": 0.0599584916
+  },
+  "tesla_to_eV2": 195.35277128183208,
+  "repo_sender": {
+    "kappa": 6283185.307179586,
+    "n_magnon": 100000000.0,
+    "P_diss_W": 2.081641330541062e-09,
+    "P_in_W": 1.040820665270531e-09,
+    "n_thermal": 1249.6972140558075
+  },
+  "amplifier_note": {
+    "n_add": 1000.0,
+    "dt_s": 1e-08,
+    "thermal_psd_quanta_per_Hz": 0.0007955819559406089,
+    "n_add_psd_quanta_per_Hz": 1e-05,
+    "thermal_over_n_add": 79.55819559406088,
+    "n_thermal_300K": 1249.6972140558075,
+    "assumed_real_Tsys_K": 380.0,
+    "note": "The honest simulation includes thermal magnon noise. Its n_add term is ~80 times smaller than that thermal PSD, so the published 1-hour bound is essentially a thermal-noise bound. A real 300 K LNA still adds a modest amount (T_sys ~ 380 K is a labelled assumption). 1/f drift is not modelled. These published simulation numbers are left unchanged."
+  },
+  "form_factor": {
+    "d_0p1m": 0.30000000000000004,
+    "d_1m": 0.030000000000000006,
+    "d_1km": 3.0000000000000008e-05
+  },
+  "alp_at_crows_0p179T_0p1m": 4.526335358202309e-11,
+  "alp_at_alps_0p179T_0p1m": 5.029261509113676e-14,
+  "alp_repo_bound_GeVinv": 0.003836516751456198,
+  "dp_at_crows": 9.824038518924822e-09,
+  "dp_repo_bound_chi": 2.767478708657706e-05,
+  "yig_drive": {
+    "hardware_draft_drive_W": 10.0,
+    "linear_ceiling_W": 0.001,
+    "ratio": 10000.0,
+    "note": "10 W is a realistic empty-cavity LSW drive (CROWS used tens of watts). It is not a linear drive for a 1 mm YIG sphere. Keep YIG at or below ~1 mW unless that sphere's Suhl threshold is measured to be higher."
+  },
+  "single_shot": {
+    "g_cf": 0.329,
+    "bit_time_s": 1e-06,
+    "P_in_W": 1.040820665270531e-09,
+    "P_out_W": 1.1414790811383764e-23,
+    "n_sys": 1584.0831200290488,
+    "amplitude_snr": 6.595488635515396e-05,
+    "note": "A 1 us single-shot decision at the 1-hour null bound has SNR far below 1. Spacelike tests must average many bits."
+  },
+  "dark_photon_window": {
+    "mass_eV": 1.5e-05,
+    "frequency_GHz": 3.626983863127377,
+    "solar_chi": 2.6666666666666667e-07,
+    "crows_chi": 4.1e-09,
+    "alps_ii_chi": 2e-07,
+    "assumed_lab_ceiling_chi": 3e-09,
+    "laboratory_only": true,
+    "note": "Dark SRF covers m < 6 ueV. CROWS has a narrow dip near 10.8 ueV. A 6-20 ueV laboratory-only window can remain. Solar cooling at 15 ueV allows chi up to ~3e-7, weaker than CROWS. CMB FIRAS and other LSW experiments still apply under their own assumptions. Haloscopes apply only if the dark photon is dark matter."
+  },
+  "alp_window": {
+    "laboratory_lsw_coherence_loss_eV": 0.0001,
+    "cast_gagg": 5.8e-11,
+    "hb_gagg": 6.6e-11,
+    "laboratory_only": true,
+    "note": "Optical LSW loses coherence above ~0.1 meV, so 100-400 ueV is open for laboratory LSW. CAST (solar) and horizontal-branch cooling still constrain g_agg ~ 6e-11 GeV^-1 in that mass range unless production is suppressed. The window is laboratory-only."
+  },
+  "kbit_claim": {
+    "assumed_chi": 3e-09,
+    "mass_eV": 1.5e-05,
+    "G_10cm": 0.5,
+    "G_1km": 3.0000000000000008e-05,
+    "g_cf_10cm": 1.9571984668757168e-08,
+    "g_cf_1km": 1.1743190801254302e-12,
+    "capacity_10cm_bps": 1687.3135970136818,
+    "capacity_1km_bps": 2.433778098318309e-05,
+    "plausible_as_telephone": false,
+    "note": "A kbit/s figure at 10 cm, Q=1e7, 100 W, 20 mK, and an assumed chi=3e-9 is a dedicated SRF LSW capacity, not a YIG telephone. At 1 km the same coupling is not a kbit/s link. chi=3e-9 is an assumed laboratory-only ceiling, not a measured coupling."
+  },
+  "link_budget": [
+    {
+      "g_cf": 0.33,
+      "power_ratio_dB": -139.57271865632492,
+      "received_quanta": 1.1033876898650587e-06
+    },
+    {
+      "g_cf": 0.01,
+      "power_ratio_dB": -169.9429974538827,
+      "received_quanta": 1.013211836423378e-09
+    },
+    {
+      "g_cf": 0.001,
+      "power_ratio_dB": -189.9429974538827,
+      "received_quanta": 1.013211836423378e-11
+    }
+  ],
+  "hardware_tiers": [
+    {
+      "name": "Repo baseline YIG",
+      "f_Hz": 5000000000.0,
+      "Q": 5000.0,
+      "P_in_W": 1.04e-09,
+      "T_phys": 300.0,
+      "T_amp": 80.0,
+      "B0_T": 0.17857142857142858,
+      "yig": true,
+      "n_sys": 1584.0831200290488,
+      "g_cf_95CL_1h": 0.20358076248201007,
+      "g_agg_95CL_1h": 0.0030179185752423365
+    },
+    {
+      "name": "High-drive 300 K YIG",
+      "f_Hz": 5000000000.0,
+      "Q": 16700.0,
+      "P_in_W": 0.001,
+      "T_phys": 300.0,
+      "T_amp": 80.0,
+      "B0_T": 0.17857142857142858,
+      "yig": true,
+      "n_sys": 1584.0831200290488,
+      "g_cf_95CL_1h": 6.215941799328546e-05,
+      "g_agg_95CL_1h": 5.2734231278572655e-05
+    },
+    {
+      "name": "Empty Cu cavity 300 K",
+      "f_Hz": 5000000000.0,
+      "Q": 20000.0,
+      "P_in_W": 10.0,
+      "T_phys": 300.0,
+      "T_amp": 80.0,
+      "B0_T": 1.0,
+      "yig": false,
+      "n_sys": 1584.0831200290488,
+      "g_cf_95CL_1h": 5.190311402439336e-07,
+      "g_agg_95CL_1h": 8.60493967992635e-07
+    },
+    {
+      "name": "Empty Cu cavity 4 K",
+      "f_Hz": 5000000000.0,
+      "Q": 100000.0,
+      "P_in_W": 10.0,
+      "T_phys": 4.0,
+      "T_amp": 3.0,
+      "B0_T": 9.0,
+      "yig": false,
+      "n_sys": 29.676265684360956,
+      "g_cf_95CL_1h": 1.4208199706663252e-08,
+      "g_agg_95CL_1h": 1.5818967718369172e-08
+    },
+    {
+      "name": "SRF dark-photon 20 mK",
+      "f_Hz": 1300000000.0,
+      "Q": 1000000000.0,
+      "P_in_W": 10.0,
+      "T_phys": 0.02,
+      "T_amp": 0.0,
+      "B0_T": 0.0,
+      "yig": false,
+      "n_sys": 1.0462208871061207,
+      "g_cf_95CL_1h": 3.536764498768568e-14
+    }
+  ],
+  "bounds": {
+    "alps_ii_gagg": 1.5e-09,
+    "osqar_gagg": 3.5e-08,
+    "crows_gagg": 4.5e-08,
+    "cast_gagg": 5.8e-11,
+    "hb_gagg": 6.6e-11,
+    "crows_chi": 4.1e-09,
+    "darksrf_2023_chi": 1.6e-09,
+    "darksrf_2026_chi_approx": 1.6e-10,
+    "alps_ii_chi": 2e-07,
+    "terrano_gpe": 7.3e-09,
+    "solar_chi_m_eV": 4e-12
+  }
+}
