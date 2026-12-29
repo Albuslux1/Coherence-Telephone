@@ -52,6 +52,22 @@ Each entry says what the paper does **not** imply for this project.
 25. Paetznick, A. et al. Improved quantum processor logical error rates. *Nature* **654**, 349–355 (2026).
 26. Tan, X. & Wang, Z. Quantum error correction assisted axion search. *Phys. Rev. D* **113**, 116030 (2026).
 
+## Transmission-plan sources (29 December 2026)
+
+These papers bound Branch L carriers. They are not evidence for a coherence field.
+
+- ALPS II Collaboration. First science results. arXiv:2512.14110.
+- Betz et al. CROWS. *Phys. Rev. D* **88**, 075014 (2013). arXiv:1310.8098.
+- Romanenko et al. Dark SRF. *Phys. Rev. Lett.* **130**, 261801 (2023). arXiv:2301.11512.
+- Dark SRF refined bound. *Phys. Rev. Lett.* **136**, 111802 (2026). arXiv:2510.02427.
+- CAST Collaboration. *Phys. Rev. Lett.* **133**, 221005 (2024). arXiv:2406.16840.
+- Ballou et al. OSQAR. *Phys. Rev. D* **92**, 092002 (2015). arXiv:1506.08082.
+- Terrano et al. *Phys. Rev. Lett.* **115**, 201801 (2015). arXiv:1508.02463.
+- Redondo and Raffelt. Solar hidden photons. arXiv:1305.2920.
+- Caputo et al. Dark photon limits: a handbook. *Phys. Rev. D* **104**, 095029 (2021).
+- Ayala et al. Horizontal-branch stars. *Phys. Rev. Lett.* **113**, 191302 (2014).
+- Touboul et al. MICROSCOPE final results. *Phys. Rev. Lett.* **129**, 121102 (2022).
+
 ## Reviews of this repository
 
 - Coherence Telephone review, November 2026: [`reviews/Coherence_Telephone_Review_2026-11.md`](reviews/Coherence_Telephone_Review_2026-11.md)

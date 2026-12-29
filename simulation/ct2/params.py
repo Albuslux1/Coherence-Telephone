@@ -18,6 +18,8 @@ DEFAULTS = dict(
     a_send=1.0e4,           # ASSUMPTION: sender steady-state magnon amplitude |a| (|a|^2 = 1e8 magnons,
                             #   a tiny precession angle -> linear regime is valid)
     n_add=1.0e3,            # ASSUMPTION: amplifier-added noise per 10 ns sample, in receiver-mode quanta
+                            # NOTE (29 Dec 2026): this is ~80x below the 300 K thermal PSD of the mode.
+                            # The published bound is essentially a thermal-noise bound. Value left unchanged.
     dt=10e-9,               # simulation step [s]
     bit_time=2e-6,          # bit duration for the tabletop runs [s]
 )

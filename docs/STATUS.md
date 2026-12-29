@@ -9,7 +9,7 @@
 
 # Status of evidence
 
-**Date:** 28 December 2026  
+**Date:** 29 December 2026  
 **Author of the hypothesis:** John Bollinger (@AlbusLux1)
 
 | Layer | Status |
@@ -21,3 +21,5 @@
 | Laboratory data | None yet. |
 
 A null result would still be useful: it becomes an upper bound on the hypothetical coupling `g_cf`.
+
+The audited plan for a real transmission test is in [`transmission/OVERVIEW.md`](transmission/OVERVIEW.md). It does not change the evidence status.

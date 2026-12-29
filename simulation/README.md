@@ -22,6 +22,7 @@ The December 2025 simulations are archived in [`../archive/v1/`](../archive/v1/)
 ```bash
 pip install -r requirements.txt
 python run_all.py
+python run_limits.py
 python -m pytest -q tests
 ```
 
@@ -45,3 +46,5 @@ Figures and tables are regenerated from the code. They are not drawn by hand.
 - Leakage levels and amplifier noise are assumptions.
 - `g_cf` is phenomenological. It is not derived from θ = 2πC.
 - Seeded RNG for reproducibility. A real run needs a hardware or quantum RNG.
+- `n_add = 1000` per 10 ns sample is about 80 times smaller than the 300 K thermal noise PSD of the mode. The published bound is essentially a thermal-noise bound. This is a note. The honest simulation parameters and results were not rewritten.
+- `run_limits.py` writes `results/limits_tables.json`. It does not change `results.json`.

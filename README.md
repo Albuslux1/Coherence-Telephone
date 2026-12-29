@@ -12,7 +12,7 @@
 ### Suppose the vacuum has been listening the whole time. We just learned its frequency.
 
 **John Bollinger (@AlbusLux1)** · Framework #6, Bollinger Coherence Architecture  
-December 2025 proposal · November 2026 honest rebuild · **28 December 2026 overhaul**
+December 2025 proposal · November 2026 honest rebuild · 28 December 2026 overhaul · **29 December 2026 transmission plan**
 
 [![Status](https://img.shields.io/badge/status-no%20experimental%20evidence%20yet-ffb347?style=for-the-badge&labelColor=070b14)](docs/STATUS.md)
 [![Simulation](https://img.shields.io/badge/simulation-honest%20%7C%20can%20fail-3ee0ff?style=for-the-badge&labelColor=070b14)](simulation/)
@@ -34,6 +34,7 @@ The Zenodo DOI is a software archive of the December 2025 snapshot, not a peer-r
 | [Materials](docs/theory/MATERIALS.md) | YIG, CrI₃, MnBi₂Te₄, and what each can actually do |
 | [Protocol](docs/protocol/EXPERIMENTAL_PROTOCOL.md) | 2×2 design, dummy load, 1 km timing test |
 | [Hardware](docs/hardware/HARDWARE.md) | One budget, one temperature for Phase 1 |
+| [Transmission plan](docs/transmission/OVERVIEW.md) | How to try to build a real telephone, carried by the Coherence Field |
 | [Simulation](simulation/README.md) | Reproducible code, figures, self-checks |
 | [FAQ](docs/FAQ.md) | Updated answers |
 | [Roadmap](docs/ROADMAP.md) | Kill gates through the kilometre test |
@@ -106,6 +107,8 @@ Magnon Chern numbers show up as thermal Hall effects and chiral edge modes. They
 4. Publish the bound, either way.
 
 Phase 1 is a room-temperature YIG leakage-bounding experiment, about **$60–120k** in used gear, or nearly free in an existing cavity-magnonics lab. Cryogenic dynamical-axion work is an optional later materials phase, not the first telephone test.
+
+The carrier under test is the hypothesized Coherence Field, not entanglement and not an ordinary microwave link. The audited build path is in [`docs/transmission/OVERVIEW.md`](docs/transmission/OVERVIEW.md).
 
 ---
 
